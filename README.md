@@ -1,6 +1,38 @@
 # youtube-transcript-toolkit
 
-Zero-dependency Node.js library, CLI, CSV datasets, and Markdown reference checklists for cleaning and converting YouTube transcripts across `.json3`, `.srt`, `.vtt`, `.txt`, and Obsidian-ready `.md`.
+Zero-dependency Node.js library, CLI, CSV datasets, Markdown checklists, and **free hosted Remote MCP Server** for extracting, cleaning, and converting YouTube transcripts across `.json3`, `.srt`, `.vtt`, `.txt`, and Obsidian-ready `.md`.
+
+## Free Hosted Remote MCP Server (Claude Desktop, Cursor & ChatGPT)
+
+Need YouTube transcripts directly inside **Claude Desktop**, **Cursor**, **Windsurf**, or any MCP client without running a local Python/Node server or signing up for an API key?
+
+- **Hosted Streamable HTTP Endpoint**: `https://cleantranscript.com/mcp`
+- **Authentication**: None required (no login, no API key)
+- **Free Tier**: 10 unique public YouTube videos/day per network (7-day edge cache; cached videos don't count)
+- **Tools Exposed**: `get_youtube_transcript`, `find_in_transcript`, `get_video_transcript_metadata`
+- **Official Docs**: [https://cleantranscript.com/mcp](https://cleantranscript.com/mcp)
+
+### Cursor (`~/.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "cleantranscript": {
+      "url": "https://cleantranscript.com/mcp"
+    }
+  }
+}
+```
+
+### Claude Desktop
+
+Open **Settings → Connectors → Add custom connector** and enter:
+
+```text
+https://cleantranscript.com/mcp
+```
+
+Save without authentication — works with standard `watch?v=`, `youtu.be/`, `/shorts/`, `/live/`, and `/embed/` URLs.
 
 ## What Is Included
 
