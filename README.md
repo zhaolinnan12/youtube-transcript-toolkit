@@ -79,9 +79,25 @@ const md = formatMarkdown(
 const cleanText = stripTimestamps(rawPanelCopy, { joinLines: true });
 ```
 
-## Browser Version
+## Browser Version & Multilingual Web Tools
 
-For a browser-based version that reads public YouTube captions directly and exports SRT, VTT, TXT, or Markdown without local setup, see [CleanTranscript](https://cleantranscript.com/).
+For a browser-based version that reads public YouTube captions directly and exports SRT, VTT, TXT, or Obsidian Markdown without local setup, see [CleanTranscript](https://cleantranscript.com/) or jump straight to a specialized tool:
+
+| Workflow / Language | Direct Web Tool |
+| :--- | :--- |
+| Plain text (no timestamps) | [YouTube to TXT without timestamps](https://cleantranscript.com/youtube-to-txt) — remove timestamps from YouTube transcript in 1 click |
+| AI Agents / Claude / Cursor | [CleanTranscript Remote MCP Server](https://cleantranscript.com/mcp) (stateless Streamable HTTP) |
+| 日本語 (ChatGPT 向け文字起こし) | [YouTube 文字起こし ChatGPT](https://cleantranscript.com/ja/youtube-transcript-for-chatgpt) |
+| 日本語 (SRT / VTT 字幕保存) | [YouTube 字幕 ダウンロード](https://cleantranscript.com/ja/youtube-subtitle-downloader) |
+| Español | [extraer texto de video de YouTube](https://cleantranscript.com/es/) |
+| Português | [extrair legendas YouTube](https://cleantranscript.com/pt/) |
+| 繁體中文 | [YouTube 影片逐字稿生成](https://cleantranscript.com/zh-tw/) |
+
+### Related Guides & Extensions
+- [SRT vs WebVTT for YouTube Subtitles & Stateless MCP on Cloudflare (DEV.to)](https://dev.to/linnan_zhao_341fdab384c18/srt-vs-webvtt-for-youtube-subtitles-byte-level-diff-hosting-a-stateless-mcp-server-on-cloudflare-3k98)
+- [How Removing Timestamps Saves 14% LLM Tokens on YouTube Transcripts (Hashnode)](https://cleantranscript.hashnode.dev/how-removing-timestamps-saves-14-llm-tokens-on-youtube-transcripts-srt-vs-vtt-spec)
+- [YouTube Transcript & Subtitle Export Spec (Telegraph)](https://telegra.ph/YouTube-Transcript--Subtitle-Export-Spec-TXT-Obsidian-YAML-SRT-WebVTT--Remote-MCP-12-08)
+- [CleanTranscript on mcpservers.org](https://mcpservers.org/servers/cleantranscript-com-mcp)
 
 ## License
 
