@@ -2,6 +2,7 @@
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-CleanTranscript-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-CleanTranscript-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-CleanTranscript-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/)
 [![PyPI](https://img.shields.io/badge/PyPI-cleantranscript-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/cleantranscript/)
 [![npm](https://img.shields.io/badge/npm-cleantranscript--cli-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/cleantranscript-cli)
 [![Remote MCP](https://img.shields.io/badge/MCP-cleantranscript.com%2Fmcp-1b2823)](https://cleantranscript.com/mcp)
@@ -102,6 +103,7 @@ For a browser-based version that reads public YouTube captions directly and expo
 ### Related Guides, Extensions & Ecosystem Listings
 - [Chrome Web Store — CleanTranscript 1-Click Extension (Zero Host Permissions)](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)
 - [Microsoft Edge Add-ons — CleanTranscript 1-Click Extension](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh)
+- [Firefox Add-ons (AMO) — CleanTranscript 1-Click Extension](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/)
 - [PyPI — `cleantranscript` Zero-Dependency Python CLI](https://pypi.org/project/cleantranscript/)
 - [Shipping a Zero-Host-Permission MV3 YouTube Transcript Extension + Official MCP (DEV.to)](https://dev.to/linnan_zhao_341fdab384c18/shipping-a-zero-host-permission-youtube-transcript-extension-to-chrome-edge-mv3-official-mcp-25h6)
 - [SRT vs WebVTT for YouTube Subtitles & Stateless MCP on Cloudflare (DEV.to)](https://dev.to/linnan_zhao_341fdab384c18/srt-vs-webvtt-for-youtube-subtitles-byte-level-diff-hosting-a-stateless-mcp-server-on-cloudflare-3k98)
