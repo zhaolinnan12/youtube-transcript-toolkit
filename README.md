@@ -1,6 +1,12 @@
 # youtube-transcript-toolkit
 
-Zero-dependency Node.js library, CLI, CSV datasets, Markdown checklists, and **free hosted Remote MCP Server** for extracting, cleaning, and converting YouTube transcripts across `.json3`, `.srt`, `.vtt`, `.txt`, and Obsidian-ready `.md`.
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-CleanTranscript-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-CleanTranscript-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh)
+[![PyPI](https://img.shields.io/badge/PyPI-cleantranscript-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/cleantranscript/)
+[![npm](https://img.shields.io/badge/npm-cleantranscript--cli-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/cleantranscript-cli)
+[![Remote MCP](https://img.shields.io/badge/MCP-cleantranscript.com%2Fmcp-1b2823)](https://cleantranscript.com/mcp)
+
+Zero-dependency Node.js library, CLI, CSV datasets, Markdown checklists, official Chrome & Edge extensions, and **free hosted Remote MCP Server** for extracting, cleaning, and converting YouTube transcripts across `.json3`, `.srt`, `.vtt`, `.txt`, and Obsidian-ready `.md`.
 
 ## Free Hosted Remote MCP Server (Claude Desktop, Cursor & ChatGPT)
 
@@ -93,11 +99,17 @@ For a browser-based version that reads public YouTube captions directly and expo
 | Português | [extrair legendas YouTube](https://cleantranscript.com/pt/) |
 | 繁體中文 | [YouTube 影片逐字稿生成](https://cleantranscript.com/zh-tw/) |
 
-### Related Guides & Extensions
+### Related Guides, Extensions & Ecosystem Listings
+- [Chrome Web Store — CleanTranscript 1-Click Extension (Zero Host Permissions)](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)
+- [Microsoft Edge Add-ons — CleanTranscript 1-Click Extension](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh)
+- [PyPI — `cleantranscript` Zero-Dependency Python CLI](https://pypi.org/project/cleantranscript/)
+- [Shipping a Zero-Host-Permission MV3 YouTube Transcript Extension + Official MCP (DEV.to)](https://dev.to/linnan_zhao_341fdab384c18/shipping-a-zero-host-permission-youtube-transcript-extension-to-chrome-edge-mv3-official-mcp-25h6)
 - [SRT vs WebVTT for YouTube Subtitles & Stateless MCP on Cloudflare (DEV.to)](https://dev.to/linnan_zhao_341fdab384c18/srt-vs-webvtt-for-youtube-subtitles-byte-level-diff-hosting-a-stateless-mcp-server-on-cloudflare-3k98)
 - [How Removing Timestamps Saves 14% LLM Tokens on YouTube Transcripts (Hashnode)](https://cleantranscript.hashnode.dev/how-removing-timestamps-saves-14-llm-tokens-on-youtube-transcripts-srt-vs-vtt-spec)
-- [YouTube Transcript & Subtitle Export Spec (Telegraph)](https://telegra.ph/YouTube-Transcript--Subtitle-Export-Spec-TXT-Obsidian-YAML-SRT-WebVTT--Remote-MCP-12-08)
-- [CleanTranscript on mcpservers.org](https://mcpservers.org/servers/cleantranscript-com-mcp)
+- [YouTube 文字起こし・字幕抽出ワークフロー (Qiita)](https://qiita.com/zhaoln2027/items/373cd664f1788799f43f) · [Zenn (@cleantranscript)](https://zenn.dev/cleantranscript)
+- [Cómo extraer texto de un video de YouTube gratis ES & PT (Blogger)](https://cleantranscript.blogspot.com/2026/12/como-extraer-texto-de-un-video-de.html)
+- [YouTube 影片逐字稿生成與去時間軸指南 (Telegraph)](https://telegra.ph/YouTube-%E5%BD%B1%E7%89%87%E9%80%90%E5%AD%97%E7%A8%BF%E7%94%9F%E6%88%90%E8%88%87%E5%8E%BB%E6%99%82%E9%96%93%E8%BB%B8%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97ChatGPTObsidian-%E8%88%87%E7%80%8F%E8%A6%BD%E5%99%A8%E6%93%B4%E5%85%85%E5%8A%9F%E8%83%BD-12-11)
+- [CleanTranscript MCP on mcpservers.org](https://mcpservers.org/servers/cleantranscript-com-mcp) · [Serverdex](https://serverdex.io/server/com-cleantranscript-youtube-transcript) · [mcptry](https://mcptry.com/servers/com.cleantranscript/youtube-transcript)
 
 ## License
 
