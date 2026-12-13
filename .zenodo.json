@@ -1,0 +1,33 @@
+{
+  "title": "CleanTranscript YouTube Transcript Toolkit: Zero-Dependency CLI, Subtitle Parsers, and Token-Efficiency Reference",
+  "description": "Zero-dependency Node.js toolkit, CLI, regex reference, and subtitle format specifications for cleaning and converting YouTube transcripts (SRT, WebVTT, timestamp-free TXT, and Obsidian Markdown). Maintained alongside the free no-login web tool at https://cleantranscript.com/ and Official Remote MCP server at https://cleantranscript.com/mcp.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Zhao, Linnan",
+      "affiliation": "CleanTranscript"
+    }
+  ],
+  "keywords": [
+    "YouTube transcript",
+    "WebVTT",
+    "SubRip SRT",
+    "LLM context preprocessing",
+    "Model Context Protocol",
+    "Obsidian Markdown"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cleantranscript.com/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cleantranscript.com/mcp",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
